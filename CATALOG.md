@@ -34,6 +34,7 @@ Generated from repository resources. Do not edit manually.
 - [Evidence Checker](skills/research/evidence-checker/SKILL.md)
 - [Evidence Comparison](skills/research/evidence-comparison/SKILL.md)
 - [Experimental Planning](skills/research/experimental-planning/SKILL.md)
+- [Health Vietnam Clinical Tools](skills/research/health-vietnam-clinical-tools/SKILL.md)
 - [Literature Synthesizer](skills/research/literature-synthesizer/SKILL.md)
 - [Reproducibility Audit](skills/research/reproducibility-audit/SKILL.md)
 - [Research Question](skills/research/research-question/SKILL.md)
