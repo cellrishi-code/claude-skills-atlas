@@ -9,6 +9,7 @@ Generated from repository resources. Do not edit manually.
 - [Biology Paper Analysis Skill](skills/biology/paper-analysis/SKILL.md)
 - [Chemistry Research Analysis](skills/chemistry/research-analysis/SKILL.md)
 - [Skill Author](skills/claude/skill-author/SKILL.md)
+- [AgentsChat](skills/coding/agentschat/SKILL.md)
 - [Code Review Skill](skills/coding/code-review/SKILL.md)
 - [Codebase Explorer](skills/coding/codebase-explorer/SKILL.md)
 - [Codebase Understanding](skills/coding/codebase-understanding/SKILL.md)
